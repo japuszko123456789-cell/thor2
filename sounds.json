@@ -1,0 +1,74 @@
+{
+ "hum": {
+  "subtitle": "subtitles.thormod.hum",
+  "sounds": [
+   "thormod:hum"
+  ]
+ },
+ "crackle": {
+  "subtitle": "subtitles.thormod.crackle",
+  "sounds": [
+   "thormod:crackle"
+  ]
+ },
+ "swing": {
+  "subtitle": "subtitles.thormod.swing",
+  "sounds": [
+   "thormod:swing"
+  ]
+ },
+ "throw": {
+  "subtitle": "subtitles.thormod.throw",
+  "sounds": [
+   "thormod:throw"
+  ]
+ },
+ "returning": {
+  "subtitle": "subtitles.thormod.returning",
+  "sounds": [
+   "thormod:returning"
+  ]
+ },
+ "catch": {
+  "subtitle": "subtitles.thormod.catch",
+  "sounds": [
+   "thormod:catch"
+  ]
+ },
+ "hammer_impact": {
+  "subtitle": "subtitles.thormod.hammer_impact",
+  "sounds": [
+   "thormod:hammer_impact"
+  ]
+ },
+ "launch": {
+  "subtitle": "subtitles.thormod.launch",
+  "sounds": [
+   "thormod:launch"
+  ]
+ },
+ "wind": {
+  "subtitle": "subtitles.thormod.wind",
+  "sounds": [
+   "thormod:wind"
+  ]
+ },
+ "strike": {
+  "subtitle": "subtitles.thormod.strike",
+  "sounds": [
+   "thormod:strike"
+  ]
+ },
+ "slam": {
+  "subtitle": "subtitles.thormod.slam",
+  "sounds": [
+   "thormod:slam"
+  ]
+ },
+ "thunder": {
+  "subtitle": "subtitles.thormod.thunder",
+  "sounds": [
+   "thormod:thunder"
+  ]
+ }
+}

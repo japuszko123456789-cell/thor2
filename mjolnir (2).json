@@ -1,0 +1,23 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "category": "equipment",
+ "pattern": [
+  "III",
+  "ISI",
+  " L "
+ ],
+ "key": {
+  "I": {
+   "item": "minecraft:iron_block"
+  },
+  "S": {
+   "item": "minecraft:nether_star"
+  },
+  "L": {
+   "item": "minecraft:lead"
+  }
+ },
+ "result": {
+  "item": "thormod:mjolnir"
+ }
+}
