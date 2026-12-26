@@ -1,6 +1,5 @@
 name: Build mod jar
 on: [push, workflow_dispatch]
-
 jobs:
   build:
     runs-on: ubuntu-latest
@@ -13,8 +12,14 @@ jobs:
       - uses: gradle/actions/setup-gradle@v4
         with:
           gradle-version: '8.8'
-      - run: gradle build --stacktrace
+      - run: |
+          unzip -q "$(ls *.zip | head -n1)" -d work
+          cd "$(dirname "$(find work -name build.gradle | head -n1)")"
+          test -d src/main/java || { echo "error: source code missing"; exit 1; }
+          gradle build --stacktrace
+          mkdir -p "$GITHUB_WORKSPACE/out"
+          cp build/libs/*.jar "$GITHUB_WORKSPACE/out/"
       - uses: actions/upload-artifact@v4
         with:
           name: thormod-jar
-          path: build/libs/*.jar
+          path: out/*.jar
